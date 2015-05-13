@@ -65,11 +65,16 @@ Status: Nothing
 Time Estimation: 12 hours
 
 8.
-Feature Name: Information about the solution
+Feature Name: Information about the solution 
+
 Description: Solutions will be attached with their meaning, or an explanation about this word.
+
 Requires: html pages, python algorithm for searching in wikipedia, design, server side database.
+
 Due: Summer
+
 Status: Nothing
+
 Time Estimation: 12 hours
 
 
