@@ -1,22 +1,38 @@
 **Features**
 
 0. 
-Feature Name: Definition Search
-Description: Every user can type a definition and its regex, and will get the answer.
-Requires: understanding how to automatically search google. storing databse, and searching in it.
+
+_Feature Name:_ Definition Search
+
+_Description:_ Every user can type a definition and its regex, and will get the answer.
+
+_Requires:_ understanding how to automatically search google. storing databse, and searching in it.
+
 Due: Milestone 2 (BETA)
+
 Status: Done
+
 Time Estimation: -
 
+
+
 1. 
+
 Feature Name: Answer Rating
-Description: Every solution to a definition will have a rating according to the users use. Users can upvote or downvote for every solution.
+
+Description: Every solution to a definition will have a rating according to the users use. Users can 
+upvote or downvote for every solution.
+
 Requires: html page for it (with UI and UX), editing the database, server side.
+
 Due: Milestone 2 (BETA)
+
 Status: Nothing
+
 Time Estimation: 10 hours
 
 2. 
+
 Feature Name: User's answers
 Description: Every user can add definition with solution to the database
 Requires: html page for it, server side.
